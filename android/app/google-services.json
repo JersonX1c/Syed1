@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "369552661697",
+    "project_id": "fabre-31e3e",
+    "storage_bucket": "fabre-31e3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369552661697:android:d6d75abb178e5ff23e4840",
+        "android_client_info": {
+          "package_name": "com.example.project_fabre"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "369552661697-akta5jelqfq4b1uh9u5cifu5n9t4k2j6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSLAKtSmK2Trx5OL14l9T-NjlupZegfYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "369552661697-akta5jelqfq4b1uh9u5cifu5n9t4k2j6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "369552661697-c34tt8m1kpnj8525vlqmij78v6bie5ep.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.projectFabre"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
